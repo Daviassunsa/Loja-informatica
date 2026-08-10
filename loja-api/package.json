@@ -1,0 +1,12 @@
+{
+  "name": "loja-api",
+  "version": "1.0.0",
+  "description": "API de controle de produtos para uma loja de informática, com persistência de dados em arquivo JSON.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
